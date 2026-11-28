@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-11-27",
+ "atualizado": "2026-11-28",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -206,6 +206,16 @@
    "expira": "15/12/2026",
    "fonte": "https://steamcommunity.com/app/3393110/allnews/",
    "visto_em": "2026-11-27",
+   "ativo": true
+  },
+  {
+   "id": "evento-temporada-2",
+   "tipo": "evento",
+   "titulo": "Temporada 2 começa em 16/12: feche a Temporada 1 antes",
+   "texto": "A NCSOFT marcou o início da Temporada 2 para 16/12; a classe nova Lutador vem em dezembro, ainda sem dia, e a moradia (ilha particular) fica para janeiro. Até a manutenção de 15/12, pegue os prêmios do Passe do Daeva da Temporada 1, gaste as moedas da loja do passe e use as Pedras Espirituais da Ressurreição do evento, porque somem. Pelo que foi divulgado, o progresso do personagem continua.",
+   "expira": "16/12/2026",
+   "fonte": "https://timesaver.gg/blog/aion-2-season-2-release-date",
+   "visto_em": "2026-11-28",
    "ativo": true
   }
  ]
