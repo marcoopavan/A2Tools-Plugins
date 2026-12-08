@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-03",
+ "atualizado": "2026-12-08",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -236,6 +236,16 @@
    "fonte": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5",
    "visto_em": "2026-12-03",
    "ativo": false
+  },
+  {
+   "id": "drops-temporada-2-2026-12",
+   "tipo": "drops",
+   "titulo": "Drops da Twitch: Temporada 2 (de 16/12 a 05/01)",
+   "texto": "A Twitch anunciou Drops novos do Aion 2 junto com o início da Temporada 2: de 16/12 a 05/01, assistindo a canais de Aion 2 com Drops ligado, e os prêmios vão para o jogo. A lista de prêmios e as horas necessárias ainda não saíram. Há também um emblema de chat da Twitch para quem assinar um canal até 18/12, mas esse é pago e não dá nada no jogo.",
+   "expira": "05/01/2027",
+   "fonte": "https://blog.twitch.tv/en/2026/12/04/winter-drops-fest-2026/",
+   "visto_em": "2026-12-08",
+   "ativo": true
   }
  ]
 }
