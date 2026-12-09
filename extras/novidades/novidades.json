@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-09",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -50,7 +50,7 @@
    "expira": "08/12/2026",
    "fonte": "https://www.playnews.gg/en/guides/aion-2-launch-rewards-how-to-claim-them-before-december-2nd",
    "visto_em": "2026-11-12",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "patch-2026-11-11",
@@ -246,6 +246,15 @@
    "fonte": "https://blog.twitch.tv/en/2026/12/04/winter-drops-fest-2026/",
    "visto_em": "2026-12-08",
    "ativo": true
+  },
+  {
+   "id": "patch-2026-12-09",
+   "tipo": "patch",
+   "titulo": "Atualização de 09/12: Energia de Od vira kinah até 15/12",
+   "texto": "Patch pequeno. Até a manutenção de 15/12 há uma receita temporária de transformação de substâncias (Substance Morph) que troca Energia de Od vinculada por 100.000 kinah vinculado e Energia de Od Pequena por 25.000, sem limite. Vale para as Energias de Od ganhas na presença \"Atreia's Call\" e no passe gratuito, que somem em 16/12: use nas expedições ou converta antes, para não perder. Entrou uma opção para mostrar ou não os números de dano a cada acerto, e o pareamento de servidores do Abismo e da Fenda muda em 16/12. Nada mudou nas habilidades do Arqueiro nem nas taxas de drop.",
+   "fonte": "https://store.steampowered.com/news/app/3393110/view/670636273800577032?l=english",
+   "visto_em": "2026-12-09",
+   "ativo": false
   }
  ]
 }
