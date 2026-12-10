@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-10",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -167,7 +167,7 @@
    "expira": "09/12/2026",
    "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0544009d40bac525ed406c",
    "visto_em": "2026-11-25",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-instalacao-corroida",
