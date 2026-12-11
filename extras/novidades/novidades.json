@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -255,6 +255,16 @@
    "fonte": "https://store.steampowered.com/news/app/3393110/view/670636273800577032?l=english",
    "visto_em": "2026-12-09",
    "ativo": false
+  },
+  {
+   "id": "evento-previa-temporada-2",
+   "tipo": "evento",
+   "titulo": "Saiu a prévia oficial da Temporada 2 (começa em 16/12)",
+   "texto": "A NCSOFT publicou hoje a prévia da Temporada 2 no site oficial: fala da classe nova Lutador, de quatro Expedições novas, das mudanças no Abismo, da moradia e traz o calendário a partir de 16/12. Não consegui abrir os detalhes da página; vale ler no endereço da fonte. Nada a fazer agora além de fechar a Temporada 1 até a manutenção de 15/12.",
+   "expira": "16/12/2026",
+   "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
+   "visto_em": "2026-12-11",
+   "ativo": true
   }
  ]
 }
