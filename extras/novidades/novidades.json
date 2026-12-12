@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-12",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -264,6 +264,16 @@
    "expira": "16/12/2026",
    "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
    "visto_em": "2026-12-11",
+   "ativo": true
+  },
+  {
+   "id": "codigo-SEASON2CELEBRATION",
+   "tipo": "codigo",
+   "titulo": "Código SEASON2CELEBRATION (até 09/03/2027)",
+   "texto": "Presente da Temporada 2: 5 Pedras de Sincronia, 25 Pedras Espirituais da Ressurreição, 5 Chaves de Cubo Oculto, 20 Baús de Mascote, 10 Baús de Visual, 20 Baús de Vínculo da Ascensão, um vale de recompensa da Forja do Abismo e baús de escolha de material e de Pedra Divina rara. Resgate dentro do jogo: Configurações > Diversos > Conta > Inserir cupom. Vale até a manutenção de 10/03/2027. Ainda não confirmado em fonte oficial.",
+   "expira": "09/03/2027",
+   "fonte": "https://gamerstogether.cz/en/aion-2-global-season-2-preview-brawler-dungeon-roadmap/",
+   "visto_em": "2026-12-12",
    "ativo": true
   }
  ]
