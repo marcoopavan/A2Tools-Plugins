@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-14",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -274,6 +274,15 @@
    "expira": "09/03/2027",
    "fonte": "https://gamerstogether.cz/en/aion-2-global-season-2-preview-brawler-dungeon-roadmap/",
    "visto_em": "2026-12-12",
+   "ativo": true
+  },
+  {
+   "id": "evento-temporada-2-calendario",
+   "tipo": "evento",
+   "titulo": "Temporada 2: calendário e entrada por Poder de Combate (a partir de 16/12)",
+   "texto": "A partir de 16/12, Expedições, Masmorra da Transcendência e Santuário passam a exigir Poder de Combate em vez de nível de item: as primeiras masmorras novas (Berço do Nada e Templo da Vida Submerso, fases 1 e 2) pedem 180 mil, e o modo Difícil, 220 mil. Depois vêm o Ninho de Dramata Moribundo em 23/12, o Abismo Médio e o modo de 100 jogadores em 30/12, e mais uma expedição, o espaço de Broche e a moradia em 13/01. No Abismo, os portais do Corredor somem (cada facção entra pela própria base) e o prêmio passa a vir de baús; entra também o Apoio de Crescimento, com equipamento de ajuda que serve para o seu personagem principal.",
+   "fonte": "https://aion.nerfplz.com/season-2/",
+   "visto_em": "2026-12-14",
    "ativo": true
   }
  ]
