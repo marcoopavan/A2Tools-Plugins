@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -283,6 +283,15 @@
    "texto": "A partir de 16/12, Expedições, Masmorra da Transcendência e Santuário passam a exigir Poder de Combate em vez de nível de item: as primeiras masmorras novas (Berço do Nada e Templo da Vida Submerso, fases 1 e 2) pedem 180 mil, e o modo Difícil, 220 mil. Depois vêm o Ninho de Dramata Moribundo em 23/12, o Abismo Médio e o modo de 100 jogadores em 30/12, e mais uma expedição, o espaço de Broche e a moradia em 13/01. No Abismo, os portais do Corredor somem (cada facção entra pela própria base) e o prêmio passa a vir de baús; entra também o Apoio de Crescimento, com equipamento de ajuda que serve para o seu personagem principal.",
    "fonte": "https://aion.nerfplz.com/season-2/",
    "visto_em": "2026-12-14",
+   "ativo": true
+  },
+  {
+   "id": "evento-titulo-ranking-transcendencia-t1",
+   "tipo": "evento",
+   "titulo": "Título e visual do 1º lugar da Transcendência para todo mundo (Temporada 1)",
+   "texto": "A NCSOFT avisou que houve uma falha na contagem dos Pontos de Ranking da Masmorra da Transcendência (monstros da luta contra Arcanis davam pontos sem dever). Para compensar, todos os jogadores vão receber o título e o item de visual do 1º lugar da Temporada 1, seja qual for a colocação. Não precisa fazer nada; o aviso foi atualizado em 15/12, então vale conferir na fonte como e quando chega.",
+   "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b20af2537ab6c8b52ef37f1",
+   "visto_em": "2026-12-15",
    "ativo": true
   }
  ]
