@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -109,7 +109,7 @@
    "expira": "15/12/2026",
    "fonte": "https://senseos.gg/guides/aion-2/events-attendance-rewards/",
    "visto_em": "2026-11-12",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "codigo-DAEVADRESSUP",
@@ -129,7 +129,7 @@
    "expira": "15/12/2026",
    "fonte": "https://endgametools.com/en/aion-2/news/aion-2-patch-notes-november-18",
    "visto_em": "2026-11-19",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "codigo-THANKSFROMAION2",
@@ -177,7 +177,7 @@
    "expira": "15/12/2026",
    "fonte": "https://endgametools.com/en/aion-2/news/aion-2-patch-notes-november-25",
    "visto_em": "2026-11-25",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-presenca-aurora-farta",
@@ -187,7 +187,7 @@
    "expira": "15/12/2026",
    "fonte": "https://endgametools.com/en/aion-2/news/aion-2-patch-notes-november-25",
    "visto_em": "2026-11-25",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "patch-2026-11-25",
@@ -206,7 +206,7 @@
    "expira": "15/12/2026",
    "fonte": "https://steamcommunity.com/app/3393110/allnews/",
    "visto_em": "2026-11-27",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-temporada-2",
@@ -226,7 +226,7 @@
    "expira": "15/12/2026",
    "fonte": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5",
    "visto_em": "2026-12-03",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "patch-2026-12-02",
@@ -293,6 +293,55 @@
    "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b20af2537ab6c8b52ef37f1",
    "visto_em": "2026-12-15",
    "ativo": true
+  },
+  {
+   "id": "codigo-AION2WITHYOU",
+   "tipo": "codigo",
+   "titulo": "Código AION2WITHYOU (até 02/03/2027)",
+   "texto": "Presente de fim de ano, uma vez por conta: 10 Energias de Od, 10 Pedras Espirituais da Ressurreição, 50 Pergaminhos de Aprimoramento de Combate, 100 Baús de Mascote, 30 Baús de Visual (arma, armadura e acessório), 20 baús de escolha de material, pergaminhos de bônus e comidas de festa. Resgate dentro do jogo: Configurações > Diversos > Conta > Inserir cupom. Vale até a manutenção de 03/03/2027. Ainda não confirmado em fonte oficial.",
+   "expira": "02/03/2027",
+   "fonte": "https://www.theclick.gg/aion-2-holiday-coupon/",
+   "visto_em": "2026-12-16",
+   "ativo": true
+  },
+  {
+   "id": "drops-festas-em-atreia-2026-12",
+   "tipo": "drops",
+   "titulo": "Drops da Twitch da Temporada 2: saiu a lista de prêmios (até 05/01)",
+   "texto": "É a campanha de 16/12 a 05/01 já avisada, agora com os prêmios: 15 Pedras Espirituais da Ressurreição com 30 minutos, 3 Vales de Personalização com 1 hora, Vale de Mudança de Aparência de 7 dias com 2 horas, 6 Códices da Alma: Redefinição com 4 horas, 8 Energias de Od com 6 horas, 3 Pedras de Sincronia com 8 horas e o enfeite de ombro Boneco de Neve com 10 horas. Assista a qualquer canal de Aion 2 com Drops ligado e resgate na Twitch até 19/01.",
+   "expira": "05/01/2027",
+   "fonte": "https://steamcommunity.com/app/3393110/allnews/",
+   "visto_em": "2026-12-16",
+   "ativo": true
+  },
+  {
+   "id": "evento-bencao-do-inverno-2026",
+   "tipo": "evento",
+   "titulo": "Evento de Natal e presente diário pelo correio (até 29/12 e 31/12)",
+   "texto": "Evento \"Winter's Blessing\" até a manutenção de 29/12: tem presença própria, missões que dão a moeda Sino Festivo para gastar na loja do evento e caixas de presente nas vilas. Além disso, até 31/12 chega um presente por dia no correio do jogo, com Energia de Od nos dias pares; cada carta some em 7 dias, então abra o correio toda vez que entrar.",
+   "expira": "29/12/2026",
+   "fonte": "https://store.steampowered.com/news/app/3393110/view/670636273800579413",
+   "visto_em": "2026-12-16",
+   "ativo": true
+  },
+  {
+   "id": "evento-presenca-segunda-jornada",
+   "tipo": "evento",
+   "titulo": "Presença de 28 dias da Temporada 2 (até 19/01)",
+   "texto": "Lista de presença nova \"Record of Second Journey\", com 28 prêmios diários (Pedras Espirituais da Ressurreição, Cristais da Alma e outros): pegue o do dia na aba de Presença até a manutenção de 19/01. Há também uma presença de comemoração de 7 dias, que vai até março e dá kinah vinculado, 20.000 Pontos de Abismo e 5 Pedras de Sincronia no sétimo dia.",
+   "expira": "19/01/2027",
+   "fonte": "https://steamcommunity.com/app/3393110/allnews/",
+   "visto_em": "2026-12-16",
+   "ativo": true
+  },
+  {
+   "id": "patch-2026-12-16",
+   "tipo": "patch",
+   "titulo": "Atualização de 16/12: começou a Temporada 2",
+   "texto": "Expedições, Transcendência e Santuário agora pedem Poder de Combate: 180 mil nas novas (Berço do Nada e Templo da Vida Submerso), 220 mil no Difícil e 120 mil nas seis expedições difíceis antigas. A Energia de Od passou a vencer em 4 semanas (a primeira leva some em 13/01), parte do kinah do conteúdo mais alto virou vinculado, o limite de compra de Fragmentos de Estigma subiu de 50 para 70 e as Moedas do Juramento foram trocadas pelas da Temporada 2. No Abismo, a entrada é pela base da facção, com 1 hora de recarga por semana por personagem, e o ranking fecha em 27/01 e 10/03; o evento do Bargott acabou. Entrou a classe Lutador com um quinto espaço de personagem grátis. Nos resumos que li não aparece mudança nas habilidades do Arqueiro; a tabela completa está na fonte.",
+   "fonte": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
+   "visto_em": "2026-12-16",
+   "ativo": false
   }
  ]
 }
