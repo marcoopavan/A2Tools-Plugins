@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -216,7 +216,7 @@
    "expira": "16/12/2026",
    "fonte": "https://timesaver.gg/blog/aion-2-season-2-release-date",
    "visto_em": "2026-11-28",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-boas-vindas-do-inverno",
@@ -264,7 +264,7 @@
    "expira": "16/12/2026",
    "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
    "visto_em": "2026-12-11",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "codigo-SEASON2CELEBRATION",
@@ -342,6 +342,25 @@
    "fonte": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
    "visto_em": "2026-12-16",
    "ativo": false
+  },
+  {
+   "id": "patch-2026-12-17",
+   "tipo": "patch",
+   "titulo": "Manutenção extra de 17/12: veja o correio do jogo",
+   "texto": "Houve uma manutenção de emergência na madrugada de hoje, por problemas de desempenho; os servidores já voltaram e não saíram notas de mudança. Um site de notícias diz que veio compensação pelo correio do jogo, sem dizer o quê: abra o correio ao entrar. Falhas conhecidas da Temporada 2, ainda sem correção: as missões de comando do Abismo Externo não contam para o objetivo semanal de comandos do Abismo, e o Templo do Fogo (Normal) só deixa entrar com nível de item 2.100 e também 80 mil de Poder de Combate. Nada mudou no Arqueiro.",
+   "fonte": "https://store.steampowered.com/news/app/3393110/view/692029006368735523",
+   "visto_em": "2026-12-17",
+   "ativo": false
+  },
+  {
+   "id": "evento-passes-temporada-2",
+   "tipo": "evento",
+   "titulo": "Dois Passes do Daeva novos com trilha gratuita (até 12/01 e 09/03)",
+   "texto": "Entraram dois passes com trilha grátis: \"AION's Call\", curto (50 níveis), com prêmios para pegar até a manutenção de 13/01, e \"New Tide\", o da temporada (100 níveis), até a manutenção de 10/03. Sobem jogando normalmente, com limite de experiência por semana, então não deixe para a última hora; pegue os prêmios e gaste as moedas da loja do passe antes dos prazos. A parte paga é opcional.",
+   "expira": "12/01/2027",
+   "fonte": "https://steamcommunity.com/app/3393110/announcements/",
+   "visto_em": "2026-12-17",
+   "ativo": true
   }
  ]
 }
