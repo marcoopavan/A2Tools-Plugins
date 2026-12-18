@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -360,6 +360,16 @@
    "expira": "12/01/2027",
    "fonte": "https://steamcommunity.com/app/3393110/announcements/",
    "visto_em": "2026-12-17",
+   "ativo": true
+  },
+  {
+   "id": "evento-previa-atualizacao-2026-12-23",
+   "tipo": "evento",
+   "titulo": "Saiu a prévia oficial da atualização de 23/12 (ajustes de classe a caminho)",
+   "texto": "A NCSOFT publicou hoje a prévia da atualização que entra na manutenção da madrugada de 23/12: chega a expedição Ninho de Dramata Moribundo (180 mil de Poder de Combate no Normal, 220 mil no Difícil), com melhorias de conforto e \"alguns ajustes de classe\". Não consegui abrir a lista completa, então ainda não sei se o Arqueiro entra nos ajustes; vale ler no endereço da fonte. Nada a fazer agora.",
+   "expira": "23/12/2026",
+   "fonte": "https://store.steampowered.com/news/app/3393110/view/478108116433502848",
+   "visto_em": "2026-12-18",
    "ativo": true
   }
  ]
