@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -370,6 +370,26 @@
    "expira": "23/12/2026",
    "fonte": "https://store.steampowered.com/news/app/3393110/view/478108116433502848",
    "visto_em": "2026-12-18",
+   "ativo": true
+  },
+  {
+   "id": "evento-papai-noel-por-um-dia-2026",
+   "tipo": "evento",
+   "titulo": "Roupa de Papai Noel grátis e bônus de ataque do Natal (até 29/12)",
+   "texto": "Missão \"Santa for a Day\": fale com o Velho Estranho no Refúgio Seguro de Altgard (nível 10 ou mais, uma vez por personagem) e entregue os presentes para ganhar o visual de roupa de Natal; as missões do Santaru, ao lado, dão um gesto e um título. Também até 29/12, o Mensageiro das Bênçãos de Festas, nas vilas, dá 1 hora de +25 de Ataque e +50 de Precisão contra monstros: pegue antes de cada expedição.",
+   "expira": "29/12/2026",
+   "fonte": "https://www.theclick.gg/aion-2-christmas-event-2026/",
+   "visto_em": "2026-12-19",
+   "ativo": true
+  },
+  {
+   "id": "evento-festival-de-inverno-shugo-2026",
+   "tipo": "evento",
+   "titulo": "Jogos do Festival Shugo dão Energia de Od, e presença de 14 dias (até 05/01)",
+   "texto": "Evento \"Winter Festival in Atreia\": dois minijogos novos do Festival Shugo dão Moedas do Festival; na aba Evento da loja do festival, a Energia de Od custa 10 moedas (até 4 por semana) e o enfeite de ombro Boneco de Neve de Gorro custa 400. As moedas somem quando o evento acaba. Há também a presença \"A Joyous Winter\", de 14 dias, com painel próprio: os dias 9 e 10 dão dois enfeites de rosto. Tudo acaba na manutenção de 06/01.",
+   "expira": "05/01/2027",
+   "fonte": "https://www.theclick.gg/aion-2-christmas-event-2026/",
+   "visto_em": "2026-12-19",
    "ativo": true
   }
  ]
