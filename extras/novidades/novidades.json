@@ -396,7 +396,7 @@
    "id": "patch-2026-12-16-arqueiro",
    "tipo": "patch",
    "titulo": "Correção: a atualização de 16/12 mexeu, sim, no Arqueiro",
-   "texto": "Dois guias que detalham a tabela de classes de 16/12 mostram mudanças grandes no Arqueiro, ao contrário do que avisei no dia. Contra monstros: Flecha de Ruptura (Burst Arrow) com cerca do dobro do dano, recarga de 20s para 15s, agora liberada pelo Tiro Marcador e dando +20% de dano por 5s; Flecha Explosiva (Explosive Arrow) cerca de +80%; Flecha Perfurante (Drill Dart) e Tiro Certeiro (Deadshot) cerca de +30%; Tiro da Tempestade (Tempest Shot) cerca de -25%; Arco da Bênção recarrega em 1 minuto. Vale rever a rotação e as especializações; os números são aproximados, ainda não conferidos na tabela oficial. Na atualização de 23/12 (manutenção das 03h30 às 06h, hora de Maceió), o Arqueiro não está na lista de ajustes anunciada.",
+   "texto": "Dois guias que detalham a tabela de classes de 16/12 mostram mudanças grandes no Arqueiro, ao contrário do que avisei no dia. Contra monstros: Flecha de Ruptura com cerca do dobro do dano, recarga de 20s para 15s, agora liberada pela Flecha de Marcação e dando +20% de dano por 5s; Flecha Explosiva cerca de +80%; Flecha Pontiaguda e Flecha Certeira cerca de +30%; Tempest Shot (deve ser a Flecha de Vento Tempestuoso) cerca de -25%; Arco da Bênção recarrega em 1 minuto. Vale rever a rotação e as especializações; os números são aproximados, ainda não conferidos na tabela oficial. Na atualização de 23/12 (manutenção das 03h30 às 06h, hora de Maceió), o Arqueiro não está na lista de ajustes anunciada.",
    "fonte": "https://expcarry.com/aion-2-season-2-patch-notes",
    "visto_em": "2026-12-22",
    "ativo": false
