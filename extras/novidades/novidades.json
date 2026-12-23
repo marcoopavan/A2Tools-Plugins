@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -400,6 +400,24 @@
    "fonte": "https://expcarry.com/aion-2-season-2-patch-notes",
    "visto_em": "2026-12-22",
    "ativo": false
+  },
+  {
+   "id": "patch-2026-12-23",
+   "tipo": "patch",
+   "titulo": "Atualização de 23/12: expedição Ninho de Dramata Moribundo",
+   "texto": "Abriu a expedição Ninho de Dramata Moribundo, no Normal e no Difícil (os guias falam em 180 mil e 220 mil de Poder de Combate, ainda sem confirmação oficial); ela dá o conjunto de armadura de Durvati e chance de peças Heroicas do Espírito Ancião, e entraram receitas para fabricar Guarda, Grevas e Elmo Heroicos. Foi corrigida a falha das missões de comando do Abismo Externo, que agora contam para as Missões de Temporada do Abismo, e a Coleta de Od passou a valer no requisito de Coleta de Penas do Apoio de Crescimento. Também dá para adicionar amigos da facção inimiga, e a tela mostra melhor recargas e efeitos. O Arqueiro não está na lista de ajustes de classe (mexeram em Templário, Feiticeiro, Invocador, Cantor, Clérigo e Lutador); não vi mudança em kinah nem em taxas de drop.",
+   "fonte": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b2b7f80792f576aeb6565a1",
+   "visto_em": "2026-12-23",
+   "ativo": false
+  },
+  {
+   "id": "evento-titulo-caca-a-ludra-entregue",
+   "tipo": "evento",
+   "titulo": "Título da Caça a Ludra foi entregue: pegue na bolsa",
+   "texto": "A NCSOFT avisou que o título de quem derrotou Ludra durante o evento foi enviado para a bolsa do personagem na manutenção de 23/12. Se você derrotou Ludra, abra a bolsa e use o item para liberar o título antes de equipar. O aviso não fala em prazo.",
+   "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2b7131180fd380b8a0c5d7",
+   "visto_em": "2026-12-23",
+   "ativo": true
   }
  ]
 }
