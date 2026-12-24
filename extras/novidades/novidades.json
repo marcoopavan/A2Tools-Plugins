@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -370,7 +370,7 @@
    "expira": "23/12/2026",
    "fonte": "https://store.steampowered.com/news/app/3393110/view/478108116433502848",
    "visto_em": "2026-12-18",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-papai-noel-por-um-dia-2026",
