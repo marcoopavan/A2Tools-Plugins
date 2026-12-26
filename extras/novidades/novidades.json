@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-26",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -418,6 +418,15 @@
    "fonte": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2b7131180fd380b8a0c5d7",
    "visto_em": "2026-12-23",
    "ativo": true
+  },
+  {
+   "id": "patch-2026-12-23-complemento",
+   "tipo": "patch",
+   "titulo": "Complemento da atualização de 23/12: 6º Estigma e dano de PvP pela metade",
+   "texto": "Três guias que detalham as notas de 23/12 trazem pontos que ficaram fora do meu aviso do dia: agora dá para equipar 6 Estigmas em vez de 5 (vale escolher o sexto do Arqueiro; não entrou fonte nova de Fragmentos de Estigma), e o dano entre jogadores caiu cerca de 50% para todas as classes, então as lutas no Abismo duram mais. A Poção de Vida Superior passou a ser vendida na aba Especial dos mercadores \"Wind Breeze\" por 500 kinah, até 100 por semana. Entrou também a Fabricação por Transferência, que aproveita peças Únicas do Senhor dos Dragões e Heroicas do Espírito Ancião para chegar ao equipamento Heroico seguinte. O Arqueiro segue sem ajuste próprio. Ainda não conferi esses pontos na página oficial.",
+   "fonte": "https://endgametools.com/en/aion-2/news/aion-2-patch-notes-december-23",
+   "visto_em": "2026-12-26",
+   "ativo": false
   }
  ]
 }
