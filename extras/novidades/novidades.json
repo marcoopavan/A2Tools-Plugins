@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-29",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -427,6 +427,16 @@
    "fonte": "https://endgametools.com/en/aion-2/news/aion-2-patch-notes-december-23",
    "visto_em": "2026-12-26",
    "ativo": false
+  },
+  {
+   "id": "evento-manutencao-2026-12-30",
+   "tipo": "evento",
+   "titulo": "Manutenção na madrugada de 30/12 (03h30 às 07h): gaste os Sinos Festivos antes",
+   "texto": "O jogo sai do ar em 30/12 das 03h30 até por volta das 07h (horário de Brasília), e é nessa manutenção que acaba o evento de Natal: gaste os Sinos Festivos na loja do evento e pegue a roupa de Papai Noel ainda hoje. As notas oficiais ainda não saíram; pelo calendário da Temporada 2, entram o Abismo Médio (previsto para uns 200 mil de Poder de Combate) e o modo de 100 jogadores, em que todos começam iguais e basta ser nível 45. Aviso de novo quando as notas saírem.",
+   "expira": "30/12/2026",
+   "fonte": "https://daevaos.com/news/global-2026-12-29-maintenance-50001467",
+   "visto_em": "2026-12-29",
+   "ativo": true
   }
  ]
 }
