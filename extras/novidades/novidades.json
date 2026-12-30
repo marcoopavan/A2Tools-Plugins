@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -322,7 +322,7 @@
    "expira": "29/12/2026",
    "fonte": "https://store.steampowered.com/news/app/3393110/view/670636273800579413",
    "visto_em": "2026-12-16",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-presenca-segunda-jornada",
@@ -380,7 +380,7 @@
    "expira": "29/12/2026",
    "fonte": "https://www.theclick.gg/aion-2-christmas-event-2026/",
    "visto_em": "2026-12-19",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-festival-de-inverno-shugo-2026",
@@ -437,6 +437,45 @@
    "fonte": "https://daevaos.com/news/global-2026-12-29-maintenance-50001467",
    "visto_em": "2026-12-29",
    "ativo": true
+  },
+  {
+   "id": "evento-baus-ano-novo-2027",
+   "tipo": "evento",
+   "titulo": "Dois Baús de Apoio de Ano Novo por 2.027 kinah cada (até 19/01)",
+   "texto": "Na Loja, aba Evento, há dois baús por 2.027 kinah cada, um de cada por servidor (nível 10 ou mais). O de Combate traz 4 Energias de Od, 30 Pedras Espirituais da Ressurreição, 30 Pergaminhos de Aprimoramento de Combate e consumíveis; o de Crescimento traz 50 mil Pedras de Aprimoramento, 10 Pedras de Sincronia e 3 Pedras da Fenda do Abismo Médio. Compre os dois antes da manutenção de 20/01.",
+   "expira": "19/01/2027",
+   "fonte": "https://happygamer.com/aion-2-happy-new-year-support-chest-event-202481/",
+   "visto_em": "2026-12-30",
+   "ativo": true
+  },
+  {
+   "id": "evento-abismo-reforcado-2027-01",
+   "tipo": "evento",
+   "titulo": "Mais kinah e Pontos de Abismo no Abismo Inferior e Médio (até 19/01)",
+   "texto": "Até a manutenção de 20/01, o Abismo Inferior e o Abismo Médio dão mais kinah (vinculado) e mais Pontos de Abismo; depois volta ao normal. Boa janela para farmar no Abismo.",
+   "expira": "19/01/2027",
+   "fonte": "https://aion.nerfplz.com/patch-notes/2026-12-30/",
+   "visto_em": "2026-12-30",
+   "ativo": true
+  },
+  {
+   "id": "evento-presenca-nova-jornada-de-luz-2027",
+   "tipo": "evento",
+   "titulo": "Presença de 28 dias de Ano Novo (até 02/02)",
+   "texto": "Nova presença \"2027: A New Journey of Light\": entre todo dia e pegue o prêmio no painel de presença. Dá Energia de Od mais ou menos dia sim, dia não; o dia 14 dá 5 Chaves do Cubo Oculto e o dia 28, 5 Pedras de Sincronia. Vai até a manutenção de 03/02, então comece logo para fechar os 28 dias.",
+   "expira": "02/02/2027",
+   "fonte": "https://aion.nerfplz.com/patch-notes/2026-12-30/",
+   "visto_em": "2026-12-30",
+   "ativo": true
+  },
+  {
+   "id": "patch-2026-12-30",
+   "tipo": "patch",
+   "titulo": "Atualização de 30/12: Abismo Médio e modo de 100 jogadores",
+   "texto": "Abriu o Abismo Médio (Reshanta): 1 hora por semana, e cada Pedra da Fenda do Abismo Médio dá mais 1 hora (até 6 por semana na aba Especial dos mercadores \"Wind Breeze\"); o Cerco de Artefato é quinta e sábado, com chefes nesses dias e na sexta e domingo. Entrou também o Abismo Externo de 100 jogadores, cada um por si: pede nível 45 e nível de item 1.000 (não é só nível 45, como eu tinha avisado), com partidas a cada 30 minutos em dois blocos, por volta do almoço e à noite (confira a hora no painel do Abismo). Ele dá Moedas do Andarilho, que compram Fragmentos de Estigma na loja do Abismo (20 por personagem, limite que sobe toda semana): é a fonte nova para o 6º Estigma do Arqueiro. O Abismo Inferior passou a aceitar menos gente ao mesmo tempo e os chefes do Abismo ficaram mais fáceis de derrubar. Não vi ajuste de classe nem mudança em taxas de drop.",
+   "fonte": "https://aion.nerfplz.com/patch-notes/2026-12-30/",
+   "visto_em": "2026-12-30",
+   "ativo": false
   }
  ]
 }
