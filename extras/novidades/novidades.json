@@ -1,6 +1,6 @@
 {
  "aviso": "Mantido pela tarefa diária 'Novidades do Aion 2'. O bot do Telegram repassa os itens novos.",
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "itens": [
   {
    "id": "codigo-TAKEFLIGHTAION2",
@@ -436,7 +436,7 @@
    "expira": "30/12/2026",
    "fonte": "https://daevaos.com/news/global-2026-12-29-maintenance-50001467",
    "visto_em": "2026-12-29",
-   "ativo": true
+   "ativo": false
   },
   {
    "id": "evento-baus-ano-novo-2027",
@@ -476,6 +476,35 @@
    "fonte": "https://aion.nerfplz.com/patch-notes/2026-12-30/",
    "visto_em": "2026-12-30",
    "ativo": false
+  },
+  {
+   "id": "drops-festas-extra-2026-12-30",
+   "tipo": "drops",
+   "titulo": "Drops da Twitch: campanha extra de Festas (até 05/01)",
+   "texto": "É uma segunda campanha, além da de Temporada 2 que já está no ar, com contagem própria: 15 Pedras Espirituais da Ressurreição com 30 minutos, 10 Baús de Mascote Misterioso com 1 hora, Vale de Mudança de Aparência de 7 dias com 2 horas, 6 Códices da Alma: Redefinição com 4 horas, 6 Energias de Od com 6 horas, 3 Pedras da Fenda do Abismo Inferior com 8 horas e 6 Pedras de Sincronia com 10 horas. Vale de 30/12 até a madrugada de 06/01 (04h59 de Brasília), em qualquer canal de Aion 2 com Drops ligado; resgate na Twitch até 19/01.",
+   "expira": "05/01/2027",
+   "fonte": "https://daevaos.com/news/global-2026-12-30-rewards-50001443",
+   "visto_em": "2026-12-31",
+   "ativo": true
+  },
+  {
+   "id": "evento-presente-ano-novo-2027",
+   "tipo": "evento",
+   "titulo": "Presente de Ano Novo no correio a partir de 01/01 às 15h (some em 7 dias)",
+   "texto": "A NCSOFT manda um presente de Ano Novo pelo correio do jogo a partir de 01/01, 15h de Brasília; a carta some 7 dias depois de chegar, então abra o correio e pegue na primeira semana do ano. O aviso não diz o que vem dentro. O presente de Natal que chegou em 25/12 vence hoje, 31/12: se ainda está no correio, pegue agora.",
+   "expira": "07/01/2027",
+   "fonte": "https://daevaos.com/news/global-2026-12-30-rewards-50001477",
+   "visto_em": "2026-12-31",
+   "ativo": true
+  },
+  {
+   "id": "evento-restauracao-equipamento-fabricado",
+   "tipo": "evento",
+   "titulo": "Suporte desfaz a Transferência de equipamento fabricado do Senhor dos Dragões",
+   "texto": "Só interessa se, antes de 30/12, você usou a Transferência para transformar uma peça fabricada do Senhor dos Dragões em peça do Espírito Ancião. Como as receitas novas de 23/12 pedem justamente a peça fabricada, o suporte do jogo desfaz a troca para quem pedir: abra um atendimento 1:1 informando servidor, personagem e as peças envolvidas, e a peça original volta com os mesmos atributos. Não é automático e o aviso não dá prazo; quem prefere ficar com a peça atual não precisa fazer nada.",
+   "fonte": "https://daevaos.com/news/global-2026-12-30-other-50001464",
+   "visto_em": "2026-12-31",
+   "ativo": true
   }
  ]
 }
